@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/drawable/bg_gradient.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:angle="135"
+        android:startColor="#0A0A14"
+        android:centerColor="#16213E"
+        android:endColor="#0F3460"
+        android:type="linear" />
+</shape>

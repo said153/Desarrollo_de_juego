@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores base -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores de jugadores con efecto neón - CORREGIDOS -->
+    <color name="player1_color">#FF00FFFF</color>
+    <color name="player1_glow">#FF0080FF</color>
+    <color name="player2_color">#FFFF00FF</color>
+    <color name="player2_glow">#FFFF0080</color>
+
+    <!-- Colores del grid -->
+    <color name="grid_color">#FF2C2C2C</color>
+    <color name="grid_glow">#FF004D4D</color>
+
+    <!-- Colores de botones -->
+    <color name="button_blue">#FF1E88E5</color>
+    <color name="button_blue_dark">#FF1565C0</color>
+    <color name="button_red">#FFF44336</color>
+    <color name="button_red_dark">#FFC62828</color>
+
+    <!-- Colores de fondo -->
+    <color name="bg_dark">#FF0A0A14</color>
+</resources>
